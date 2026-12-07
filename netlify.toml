@@ -1,0 +1,5 @@
+# O Netlify publica SOMENTE a pasta "site/".
+# Tudo em "rascunhos/" fica fora do ar até ser movido para "site/".
+[build]
+  publish = "site"
+  command = ""
