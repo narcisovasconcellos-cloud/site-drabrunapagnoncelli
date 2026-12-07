@@ -1,0 +1,91 @@
+.bio {
+  min-height: 100vh; min-height: 100svh; height: 100svh;
+  max-width: 480px; margin: 0 auto;
+  display: flex; flex-direction: column;
+  padding: 0 18px calc(18px + env(safe-area-inset-bottom));
+  overflow: clip;
+}
+
+/* ---------- foto ---------- */
+.palco { position: relative; flex: 1 1 0; min-height: 330px; container-type: size; }
+.nome-fundo {
+  position: absolute; left: 50%; top: 1.5cqh; translate: -50% 0; white-space: nowrap;
+  font-family: var(--serif); font-style: italic; font-weight: 200; line-height: 1;
+  font-size: min(calc(250cqw / var(--letras, 6)), 34cqh); letter-spacing: -.045em; padding: .14em .1em 0;
+  color: transparent; background: linear-gradient(180deg, var(--tom-500), rgb(var(--medio-escuro-rgb) / .28));
+  -webkit-background-clip: text; background-clip: text;
+}
+.arco { position: absolute; left: 50%; bottom: 0; translate: -50% 0; height: 82%; width: min(84%, 62cqh); }
+.arco span { position: absolute; inset: 0; border-radius: 999px 999px 40px 40px; }
+.arco span:first-child { background: linear-gradient(180deg, var(--tom-300), var(--tom-200) 60%, rgb(var(--fundo-rgb) / 0)); }
+.arco span:last-child { inset: -12px -12px 0; border-radius: 999px 999px 0 0; border: 1px solid rgb(var(--acento-rgb) / .24); border-bottom: 0; -webkit-mask: linear-gradient(#000 45%, transparent 88%); mask: linear-gradient(#000 45%, transparent 88%); }
+.retrato { position: absolute; inset: 7% 0 -28px; display: flex; justify-content: center; pointer-events: none; }
+.retrato img {
+  height: 108%; width: auto; max-width: none; object-fit: cover; object-position: top;
+  -webkit-mask: linear-gradient(#000 74%, transparent 93%); mask: linear-gradient(#000 74%, transparent 93%);
+}
+
+/* ---------- botões ---------- */
+.painel { position: relative; z-index: 2; margin-top: -48px; text-align: center; }
+.apresentacao { margin: 0 12px 14px; padding: 12px 16px 14px; border-radius: 30px; }
+.apresentacao > * { position: relative; z-index: 1; }
+.apresentacao h1 { font-size: clamp(2.3rem, 11vw, 2.9rem); line-height: 1.05; }
+.apresentacao p { font-size: .86rem; color: var(--tinta); }
+.links { list-style: none; display: grid; gap: 11px; }
+.link {
+  display: grid; grid-template-columns: 46px 1fr 46px; align-items: center;
+  min-height: 62px; padding: 0 8px; border-radius: 999px; text-decoration: none;
+  font-weight: 600; font-size: 1rem;
+  transition: transform .5s var(--ease), box-shadow .5s var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+.link:hover { transform: translateY(-2px) scale(1.012); }
+.link:active { transform: scale(.972); transition-duration: .12s; }
+.link > * { position: relative; z-index: 1; }
+.link .icone { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.72); box-shadow: inset 0 1px 0 #fff; }
+.link svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.link .seta { justify-self: center; transition: translate .5s var(--ease); }
+.link:hover .seta { translate: 4px 0; }
+.link-principal .icone { background: rgba(255,255,255,.18); box-shadow: inset 0 1px 0 rgba(255,255,255,.35); }
+.link-principal.btn-solido::after { z-index: 0; }
+.insta { display: inline-flex; min-height: 44px; align-items: center; margin-top: 6px; font-size: .85rem; font-weight: 600; text-underline-offset: 4px; }
+.registro { font-size: .75rem; color: var(--tinta-suave); margin-top: 8px; }
+[hidden] { display: none !important; }
+
+/* telas baixas */
+@media (max-height: 700px) and (max-width: 899px) {
+  .bio { height: auto; }
+  .palco { min-height: 340px; flex-basis: 340px; flex-grow: 0; }
+}
+
+/* computador */
+@media (min-width: 900px) {
+  .bio { max-width: 1120px; display: grid; grid-template-columns: 1.1fr .9fr; grid-template-rows: 100%; align-items: center; gap: 56px; min-height: 620px; padding: 0 40px; }
+  .palco { height: 100%; }
+  .nome-fundo { top: 7cqh; }
+  .arco { height: 80%; bottom: 3%; }
+  .retrato { inset: 8% 0 0; }
+  .painel { margin: 0; text-align: left; }
+  .apresentacao h1 { font-size: clamp(3.6rem, 6vw, 5.4rem); }
+  .apresentacao p { font-size: 1.05rem; margin-top: 12px; color: var(--tinta-suave); }
+  .apresentacao.glass { margin: 0 0 34px; padding: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .apresentacao.glass::before, .apresentacao.glass::after { content: none; }
+  .links { gap: 14px; max-width: 430px; }
+  .link { min-height: 68px; text-align: center; }
+}
+
+/* marca e endereço (Dra. Bruna) */
+.apresentacao .logo { width: 46px; height: 46px; object-fit: contain; margin: 0 auto 4px; }
+.endereco, .aviso { font-size: .75rem; color: var(--tinta-suave); margin-top: 6px; line-height: 1.5; }
+.aviso { opacity: .85; }
+
+/* celular baixo (ex.: 360x640): foto, nome e os quatro botões na primeira tela */
+@media (max-height: 700px) and (max-width: 899px) {
+  .palco { min-height: 270px; flex-basis: 270px; }
+  .apresentacao .logo { display: none; }
+  .apresentacao { padding: 8px 14px 10px; margin-bottom: 10px; }
+  .apresentacao h1 { font-size: 2.05rem; }
+  .links { gap: 8px; }
+  .link { min-height: 54px; }
+  .link .icone { width: 40px; height: 40px; }
+}
