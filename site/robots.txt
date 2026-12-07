@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drabrunapagnoncelli.com.br/sitemap.xml
