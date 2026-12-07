@@ -1,0 +1,24 @@
+/* Paleta da marca Dra. Bruna Pagnoncelli: #E4CBB6 areia, #B2846B caramelo (nunca em texto pequeno),
+   #819B8B e #627B68 verdes, #4C3324 marrom. Do claro ao escuro. */
+:root {
+  --branco: #ffffff;
+  --tom-50: #faf5f0;
+  --tom-200: #f1e4d8;
+  --tom-250: #ead7c6;
+  --tom-300: #e4cbb6;
+  --tom-400: #d6b9a0;
+  --tom-500: #b2846b;
+  --tom-600: #819b8b;
+  --tom-700: #627b68;
+  --tom-800: #4c5f50;
+  --tinta: #4c3324;
+  --tinta-suave: #6b5243;
+  --sombra-rgb: 76 51 36;
+  --tinta-rgb: 76 51 36;
+  --acento-rgb: 98 123 104;
+  --medio-rgb: 214 185 160;
+  --medio-escuro-rgb: 178 132 107;
+  --luz-rgb: 228 203 182;
+  --fundo-rgb: 250 245 240;
+  --reflexo-rgb: 255 246 236;
+}

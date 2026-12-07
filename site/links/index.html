@@ -1,268 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dra. Bruna Pagnoncelli | Links</title>
-<meta name="description" content="Agende sua avaliação com a Dra. Bruna Pagnoncelli, farmacêutica esteta em Balneário Camboriú. CRF-SC nº 6890.">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F8F1EA">
-<link rel="canonical" href="https://drabrunapagnoncelli.com.br/links/">
-<link rel="apple-touch-icon" href="/img/icone-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: acolhedora, calma, profissional; poucas palavras, muito ar.
-   IDEA: um cartão de visita impresso em papel de algodão, com o arco da sala de atendimento.
-   PICTURE: foto da Bruna em moldura de arco sobre o arco areia, nome gigante ao fundo.
-   COLOUR and TYPE: areia #E4CBB6, verde #627B68 para a ação, marrom #4C3324 no texto; Playfair + Raleway.
-   LAYOUT: celular primeiro: foto, nome e botões na primeira tela; abaixo, tratamentos, como funciona, onde atendo. */
-:root{
-  color-scheme:light;
-  --areia:#E4CBB6; --caramelo:#B2846B; --salvia:#819B8B; --verde:#627B68; --cafe:#4C3324;
-  --fundo:#F8F1EA; --fundo2:#F2E6DB; --tinta:#4C3324; --tinta2:#6B5243;
-  --serif:"Playfair Display",Georgia,serif; --sans:"Raleway",system-ui,sans-serif;
-  --ease:cubic-bezier(.19,1,.22,1);
-}
-*{box-sizing:border-box;min-width:0;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--fundo);color:var(--tinta);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance}
-:focus-visible{outline:2px solid var(--verde);outline-offset:3px;border-radius:999px}
-
-/* luz de fundo */
-.luz{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.luz i{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
-.luz i:nth-child(1){width:60vmax;height:60vmax;left:-20vmax;top:-18vmax;background:radial-gradient(#F1DDCB,transparent 70%)}
-.luz i:nth-child(2){width:46vmax;height:46vmax;right:-18vmax;top:30vh;background:radial-gradient(rgba(129,155,139,.28),transparent 70%)}
-
-/* ---------- primeira tela ---------- */
-.bio{position:relative;z-index:1;min-height:100svh;max-width:480px;margin:0 auto;display:flex;flex-direction:column;padding:0 18px 22px}
-.palco{position:relative;flex:1 1 0;min-height:330px;container-type:size}
-.nome-fundo{position:absolute;left:50%;top:2cqh;translate:-50% 0;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:min(46cqw,30cqh);line-height:1;letter-spacing:-.03em;padding:.1em .08em 0;color:transparent;background:linear-gradient(180deg,var(--caramelo),rgba(178,132,107,.12));-webkit-background-clip:text;background-clip:text;opacity:.55}
-.arco{position:absolute;left:50%;bottom:0;translate:-50% 0;height:80%;width:min(80%,58cqh)}
-.arco span{position:absolute;inset:0;border-radius:999px 999px 36px 36px}
-.arco span:first-child{background:linear-gradient(180deg,#EBD7C6,var(--areia) 55%,rgba(228,203,182,0))}
-.arco span:last-child{inset:-12px -12px 0;border-radius:999px 999px 0 0;border:1px solid rgba(178,132,107,.45);border-bottom:0;-webkit-mask:linear-gradient(#000 45%,transparent 88%);mask:linear-gradient(#000 45%,transparent 88%)}
-.retrato{position:absolute;left:50%;bottom:4%;translate:-50% 0;height:78%;width:min(74%,54cqh);display:grid;place-items:center;border-radius:999px 999px 36px 36px;overflow:hidden}
-.retrato{box-shadow:0 24px 50px rgba(76,51,36,.18);border:6px solid rgba(255,255,255,.7)}
-.retrato img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
-.logo{display:block;width:64px;height:auto;margin:0 auto 6px}
-.gota{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,.25) 38%,rgba(129,155,139,.35) 100%);box-shadow:inset -4px -6px 12px rgba(98,123,104,.25),0 10px 24px rgba(76,51,36,.12);animation:flutua var(--t,6s) ease-in-out var(--d,0s) infinite alternate}
-@keyframes flutua{to{transform:translateY(-12px)}}
-
-.painel{position:relative;z-index:2;margin-top:-44px;text-align:center}
-.vidro{background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border:1px solid rgba(255,255,255,.7);box-shadow:0 12px 34px rgba(76,51,36,.10)}
-@media (prefers-reduced-transparency:reduce){.vidro{background:#FBF6F1;-webkit-backdrop-filter:none;backdrop-filter:none}}
-.apresentacao{margin:0 10px 14px;padding:14px 16px 16px;border-radius:30px}
-.apresentacao h1{font-size:clamp(30px,8.6vw,38px)}
-.apresentacao .area{margin-top:4px;font-size:14px;font-weight:500;color:var(--tinta2)}
-.apresentacao .frase{margin-top:8px;font:italic 400 17px/1.35 var(--serif);color:var(--verde)}
-
-.links{list-style:none;padding:0;display:grid;gap:11px}
-.link{display:grid;grid-template-columns:46px 1fr 46px;align-items:center;min-height:62px;padding:0 8px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px;color:var(--cafe);transition:transform .5s var(--ease),box-shadow .5s var(--ease);-webkit-tap-highlight-color:transparent}
-.link:hover{transform:translateY(-2px)}
-.link:active{transform:scale(.97);transition-duration:.12s}
-.link .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.8)}
-.link svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.link .seta{justify-self:center;transition:translate .5s var(--ease)}
-.link:hover .seta{translate:4px 0}
-.principal{background:var(--verde);color:#fff;box-shadow:0 14px 30px rgba(98,123,104,.35)}
-.principal .ic{background:rgba(255,255,255,.16)}
-.principal[aria-disabled=true]{background:#9AA89E;box-shadow:none;cursor:default}
-.marcado{margin-top:14px;font-size:13px;color:var(--tinta2)}
-.rolar{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;font-size:13px;font-weight:600;text-decoration:none;color:var(--verde)}
-.rolar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
-
-/* ---------- seções abaixo ---------- */
-.secao{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:72px clamp(20px,5vw,64px) 8px}
-.secao h2{font-size:clamp(30px,7vw,44px);color:var(--cafe)}
-.secao .sub{margin-top:8px;max-width:56ch;color:var(--tinta2)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding:0;list-style:none}
-.chips a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;background:#fff;border:1px solid rgba(178,132,107,.35);transition:background .4s,border-color .4s}
-.chips a:hover{background:var(--fundo2);border-color:var(--caramelo)}
-.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:26px;padding:0;list-style:none;counter-reset:p}
-.passos li{position:relative;padding:22px 20px 20px;border-radius:26px 26px 18px 18px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.5))}
-.passos li::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;margin-bottom:12px;font:italic 18px/1 var(--serif);color:#fff;background:var(--salvia)}
-.passos h3{font-size:21px;color:var(--cafe)}
-.passos p{margin-top:6px;font-size:15px;color:var(--tinta2)}
-.local{display:grid;gap:24px;align-items:center;margin-top:26px;padding:28px;border-radius:200px 200px 28px 28px;background:var(--areia)}
-.local address{font-style:normal;font-size:17px;line-height:1.6}
-.local address strong{display:block;font:500 22px/1.2 var(--serif);margin-bottom:6px}
-.btn2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--cafe);color:var(--cafe);background:rgba(255,255,255,.5)}
-.btn2:hover{background:#fff}
-.final{text-align:center;padding-bottom:28px}
-.final .principal{display:inline-grid;margin-top:24px;min-width:min(100%,360px)}
-footer{position:relative;z-index:1;text-align:center;padding:40px 20px 36px;font-size:13px;line-height:1.7;color:var(--tinta2)}
-footer p+p{margin-top:4px}
-
-@media (max-height:680px) and (max-width:899px){.bio{min-height:auto}.palco{flex:0 0 330px}}
-@media (min-width:900px){
-  .bio{max-width:1120px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;height:100svh;min-height:640px;max-height:900px;padding:0 40px}
-  .palco{height:82%}
-  .painel{margin:0;text-align:left}
-  .apresentacao{margin:0 0 30px;padding:0;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-  .logo{width:92px;margin:0 0 12px}
-  .apresentacao h1{font-size:clamp(48px,5vw,64px)}
-  .apresentacao .area{font-size:16px}
-  .apresentacao .frase{font-size:22px}
-  .links{max-width:430px}
-  .link{min-height:66px}
-  .local{grid-template-columns:1fr auto;padding:56px 64px 40px}
-}
-/* animação só com JS e sem movimento reduzido */
-.motion .entra{opacity:0;transform:translateY(28px)}
-@media (prefers-reduced-motion:reduce){.gota{animation:none}html{scroll-behavior:auto}}
-</style>
-<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dra. Bruna Pagnoncelli | Harmonização facial integral</title>
+  <meta name="description" content="Agende sua avaliação com a Dra. Bruna Pagnoncelli, em Balneário Camboriú. CRF-SC nº 6890.">
+  <meta name="theme-color" content="#faf5f0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Dra. Bruna Pagnoncelli">
+  <meta property="og:description" content="Sua beleza, reconhecida de novo.">
+  <meta property="og:image" content="https://drabrunapagnoncelli.com.br/img/compartilhar.jpg">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/foto-links.webp" as="image">
+  <link rel="stylesheet" href="css/paleta.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/links.css">
 </head>
 <body>
-<div class="luz" aria-hidden="true"><i></i><i></i></div>
+  <div class="luz" aria-hidden="true"><i></i><i></i><i></i></div>
 
-<main>
-  <section class="bio">
-    <div class="palco">
-      <p class="nome-fundo" aria-hidden="true">Bruna</p>
-      <div class="arco" aria-hidden="true"><span></span><span></span></div>
-      <div class="retrato" id="retrato">
-        <img src="/links/img/bruna.webp" srcset="/links/img/bruna-sm.webp 520w, /links/img/bruna.webp 840w" sizes="(min-width:900px) 460px, 80vw" width="840" height="1200" fetchpriority="high" alt="Bruna Pagnoncelli, farmacêutica esteta, em seu ambiente de atendimento">
+  <main class="bio">
+    <div class="palco" data-palco>
+      <p class="nome-fundo" aria-hidden="true" data-camada="-10" data-letras>Bruna</p>
+      <div class="arco" data-camada="6"><span></span><span></span></div>
+      <div class="retrato" data-camada="12">
+        <img src="assets/img/foto-links.webp"
+             srcset="assets/img/foto-links-sm.webp 640w, assets/img/foto-links.webp 706w"
+             sizes="(min-width: 900px) 520px, 90vw"
+             width="706" height="1291" fetchpriority="high"
+             alt="Foto de Dra. Bruna Pagnoncelli">
       </div>
-      <i class="gota" aria-hidden="true" style="--s:56px;left:2%;top:64%"></i>
-      <i class="gota" aria-hidden="true" style="--s:34px;right:7%;top:34%;--t:7s;--d:-3s"></i>
+      <i class="gota" style="--s:64px; left:-3%; top:62%;" aria-hidden="true" data-camada="30"></i>
+      <i class="gota" style="--s:40px; right:8%; top:26%; --t:7s; --d:-3s;" aria-hidden="true" data-camada="42"></i>
     </div>
 
     <div class="painel">
-      <header class="apresentacao vidro">
-        <img class="logo" src="/links/img/logo.png" width="240" height="193" alt="">
+      <header class="apresentacao glass">
+        <img class="logo" src="assets/img/logo.png" width="120" height="120" alt="">
         <h1>Dra. Bruna Pagnoncelli</h1>
-        <p class="area">Harmonização facial integral</p>
-        <p class="frase">Sua beleza, reconhecida de novo.</p>
+        <p>Harmonização facial integral</p>
       </header>
 
-      <nav aria-label="Links da Dra. Bruna Pagnoncelli">
+      <nav aria-label="Links de Dra. Bruna Pagnoncelli">
         <ul class="links">
-          <li><a class="link principal" data-agendar href="#" target="_blank" rel="noopener">
-            <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10h17M9 15l2 2 4-4"/></svg></span>
-            <span>Agendar avaliação</span>
-            <svg class="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a class="link vidro" href="https://drabrunapagnoncelli.com.br/#tratamentos">
-            <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3.5c2.6 3.2 5.5 6.4 5.5 10a5.5 5.5 0 0 1-11 0c0-3.6 2.9-6.8 5.5-10Z"/></svg></span>
-            <span>Conhecer os tratamentos</span>
-            <svg class="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a class="link vidro" href="https://drabrunapagnoncelli.com.br/#sobre">
-            <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg></span>
-            <span>Sobre mim</span>
-            <svg class="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
-          <li><a class="link vidro" data-mapa href="#" target="_blank" rel="noopener">
-            <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
-            <span>Onde atendo</span>
-            <svg class="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li>
+            <a class="link link-principal btn-solido" href="#" data-agendar>
+              <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10h17M9 15l2 2 4-4"/></svg></span>
+              <span class="texto">Agendar avaliação</span>
+              <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="link glass" href="sobre.html">
+              <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg></span>
+              <span class="texto">Mais sobre mim</span>
+              <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="link glass" href="/#tratamentos">
+              <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c2.6 3.1 4.5 5.7 4.5 8.2a4.5 4.5 0 0 1-9 0c0-2.5 1.9-5.1 4.5-8.2Z"/></svg></span>
+              <span class="texto">Conhecer os tratamentos</span>
+              <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="link glass" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+981%2C+196+-+Centro%2C+Balne%C3%A1rio+Cambori%C3%BA+-+SC%2C+88330-750" target="_blank" rel="noopener">
+              <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+              <span class="texto">Onde atendo</span>
+              <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
         </ul>
       </nav>
-      <p class="marcado">Atendimento somente com horário marcado · Balneário Camboriú</p>
-      <a class="rolar" href="#tratamentos">Ver mais <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+
+      <a class="insta" data-instagram hidden target="_blank" rel="noopener">Siga no Instagram</a>
+      <p class="registro" data-identificacao hidden></p>
+      <p class="endereco">Rua 981, nº 196, Centro · Balneário Camboriú<br>Somente com horário marcado</p>
+      <p class="aviso">Conteúdo informativo. A indicação de qualquer procedimento depende de avaliação individual.</p>
     </div>
-  </section>
+  </main>
 
-  <section class="secao" id="tratamentos">
-    <h2 class="entra">Tratamentos avaliados no atendimento</h2>
-    <p class="sub entra">Cada indicação é definida na avaliação individual, depois de conversar sobre o que você busca.</p>
-    <ul class="chips entra" id="chips"></ul>
-  </section>
-
-  <section class="secao">
-    <h2 class="entra">Como funciona</h2>
-    <ol class="passos" id="passos"></ol>
-  </section>
-
-  <section class="secao">
-    <h2 class="entra">Onde atendo</h2>
-    <div class="local entra">
-      <address><strong>Balneário Camboriú, SC</strong>Rua 981, nº 196, Centro<br>CEP 88330-750<br>Somente com horário marcado</address>
-      <a class="btn2" data-mapa href="#" target="_blank" rel="noopener">Ver no mapa</a>
-    </div>
-  </section>
-
-  <section class="secao final">
-    <h2 class="entra">Vamos conversar sobre o seu caso?</h2>
-    <a class="link principal entra" data-agendar href="#" target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7Z"/></svg></span>
-      <span>Agendar pelo WhatsApp</span>
-      <svg class="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </section>
-</main>
-
-<footer>
-  <p>Bruna Costa Pagnoncelli · Farmacêutica · CRF-SC nº 6890</p>
-  <p>Conteúdo informativo. A indicação de qualquer procedimento depende de avaliação individual.</p>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script>
-{
-  /* ===== DADOS: o único lugar para editar ===== */
-  const CONFIG = {
-    whatsapp: '5547999866785',
-    mensagem: 'Olá, vim pelo Instagram e gostaria de agendar uma avaliação.',
-    linkAgenda: '', // se um dia houver agenda online, cole o link aqui e ele substitui o WhatsApp
-    mapa: 'https://www.google.com/maps/search/?api=1&query=Rua+981%2C+196+-+Centro%2C+Balne%C3%A1rio+Cambori%C3%BA+-+SC%2C+88330-750',
-    site: 'https://drabrunapagnoncelli.com.br',
-    tratamentos: [
-      ['Toxina botulínica', '/tratamentos/toxina-botulinica/'],
-      ['Reconecta', '/#tratamentos'],
-      ['Skinbooster', '/#tratamentos'],
-      ['Preenchimento com ácido hialurônico', '/#tratamentos'],
-      ['Enzimas', '/#tratamentos'],
-      ['Peeling químico', '/#tratamentos'],
-      ['Microagulhamento', '/#tratamentos']
-    ],
-    passos: [
-      ['Contato pelo WhatsApp', 'Você envia uma mensagem e combinamos o melhor horário.'],
-      ['Avaliação individual', 'Conversamos sobre o que você busca e avalio o seu caso.'],
-      ['Plano explicado', 'Explico as opções indicadas, os cuidados e o que esperar de cada etapa.'],
-      ['Acompanhamento', 'Depois do procedimento, sigo em contato para acompanhar você.']
-    ]
-  };
-
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const agendar = CONFIG.linkAgenda || (CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.mensagem)}` : '');
-  document.querySelectorAll('[data-agendar]').forEach(a => {
-    if (agendar) a.href = agendar;
-    else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.querySelector('span:nth-child(2)').textContent = 'Agenda em breve'; }
-  });
-  document.querySelectorAll('[data-mapa]').forEach(a => a.href = CONFIG.mapa);
-  document.getElementById('chips').innerHTML = CONFIG.tratamentos
-    .map(([n, u]) => `<li><a href="${esc(CONFIG.site + u)}">${esc(n)}</a></li>`).join('');
-  document.getElementById('passos').innerHTML = CONFIG.passos
-    .map(([t, p]) => `<li class="entra"><h3>${esc(t)}</h3><p>${esc(p)}</p></li>`).join('');
-
-  const motion = document.documentElement.classList.contains('motion');
-  if (!window.gsap) { document.documentElement.classList.remove('motion'); }
-  else if (motion) {
-    gsap.timeline({ defaults: { ease: 'expo.out', duration: 1.5 } })
-      .from('.arco', { yPercent: 24, scaleX: .74, opacity: 0, transformOrigin: '50% 100%' }, 0)
-      .from('.nome-fundo', { y: 60, opacity: 0, duration: 1.9 }, .1)
-      .from('.retrato', { y: 50, opacity: 0 }, .25)
-      .from('.gota', { scale: 0, opacity: 0, stagger: .15, ease: 'back.out(1.6)', duration: 1.1 }, .8)
-      .from('.apresentacao', { y: 30, opacity: 0, duration: 1.2 }, .5)
-      .from('.links li', { y: 40, opacity: 0, stagger: .08, duration: 1.2 }, .6)
-      .from('.marcado, .rolar', { opacity: 0, duration: 1 }, 1.1);
-
-    if (window.ScrollTrigger) {
-      gsap.registerPlugin(ScrollTrigger);
-      gsap.utils.toArray('.entra').forEach(el => gsap.to(el, {
-        opacity: 1, y: 0, duration: 1.1, ease: 'expo.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
-      }));
-      addEventListener('load', () => ScrollTrigger.refresh());
-    } else {
-      gsap.set('.entra', { opacity: 1, y: 0 });
-    }
-  }
-}
-</script>
+  <script src="js/config.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/links.js"></script>
 </body>
 </html>
